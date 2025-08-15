@@ -9,7 +9,7 @@ Proyecto con funciones basicas y avanzadas de operaciones matematicas usando:
 ## Instalación
 1. Clona el repositorio:
    ```bash
-   git clone https://github.com/anthony88-55/Calculadora_Clientifica
+   git clone https://github.com/anthony88-55/Calculadora_Cientifica
 
 2. Ejecuta el archivo main.py y le aparecera un menú de opciones
 
